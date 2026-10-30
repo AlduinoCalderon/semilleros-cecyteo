@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Recursos & Demos Interactivas · CECyTE Maker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+    <!-- Theme Toggle Button -->
+    <div class="theme-toggle" id="theme-toggle" title="Cambiar Tema">☀️</div>
+
+    <div class="ambient-glow"></div>
+    <canvas id="particles-canvas"></canvas>
+
+    <div class="container">
+
+        <!-- Navigation Bar -->
+        <nav class="nav-bar reveal">
+            <a href="index.html" class="back-link">
+                <span>←</span>
+                <span>Volver al Ecosistema</span>
+            </a>
+            <span class="badge-tag badge-cyan">Demos en Vivo</span>
+        </nav>
+
+        <!-- Header -->
+        <header class="header reveal">
+            <div class="logo-maker-wrapper">
+                <img src="./Logo/Horizontal Letra Blanca.png" id="main-logo" alt="CECyTE Logo">
+                <span class="maker-text">Maker</span>
+            </div>
+            <div class="status-badge">
+                <div class="pulse"></div> Laboratorios & Demos Interactivas
+            </div>
+            <h1>Plataformas de Experimentación</h1>
+            <p>Herramientas prácticas, simuladores interactivos y bancos de pruebas en la nube diseñados para acelerar el desarrollo tecnológico de nuestros estudiantes y docentes.</p>
+        </header>
+
+        <!-- Demos Grid -->
+        <div class="resources-grid">
+
+            <!-- Demo 1: Arduino 3D Simulator -->
+            <div class="glass-card resource-card arduino card-hover reveal">
+                <div>
+                    <div class="card-top-meta">
+                        <span class="badge-tag badge-green">⚡ Simulador 3D</span>
+                        <span class="level-tag">Principiante a Intermedio</span>
+                    </div>
+
+                    <div class="resource-header">
+                        <div class="resource-icon">🤖</div>
+                        <div class="resource-title-group">
+                            <h2>Aprende Arduino</h2>
+                            <div class="resource-subtitle">Simulador 3D y lecciones paso a paso</div>
+                        </div>
+                    </div>
+
+                    <p class="resource-description">
+                        Entorno virtual tridimensional interactivo que se ejecuta directamente en el navegador. Permite a los estudiantes cablear circuitos electrónicos, conectar sensores, programar microcontroladores en tiempo real y visualizar el flujo de corriente y esquemáticos sin necesidad de equipo físico inicial.
+                    </p>
+
+                    <ul class="feature-list">
+                        <li class="feature-item">
+                            <span class="bullet">🕹️</span>
+                            <span><strong>16 lecciones interactivas</strong> estructuradas en español</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="bullet">🔄</span>
+                            <span><strong>Inspección 3D 360°</strong> con giro, zoom y vista esquemática</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="bullet">⚡</span>
+                            <span><strong>Animación de flujo de corriente</strong> y detección de polaridad</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="bullet">💻</span>
+                            <span><strong>Editor de código C/C++</strong> con consola de monitor serie en vivo</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="bullet">🌐</span>
+                            <span><strong>100% en la nube</strong>, sin descargas, accesible desde cualquier dispositivo</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card-actions">
+                    <a href="https://learn-arduino-red.vercel.app/es/" target="_blank" rel="noopener noreferrer" class="cta-button btn-green" title="Abrir simulador en nueva pestaña">
+                        <span>Abrir Simulador 3D</span>
+                        <span>↗</span>
+                    </a>
+                    <button class="btn-copy" onclick="copyToClipboard('https://learn-arduino-red.vercel.app/es/', this)" title="Copiar enlace directo">
+                        <span>📋</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Demo 2: ESP32-S3 Bench Guide -->
+            <div class="glass-card resource-card esp32 card-hover reveal">
+                <div>
+                    <div class="card-top-meta">
+                        <span class="badge-tag badge-cyan">🔬 Banco de Pruebas</span>
+                        <span class="level-tag">Intermedio a Avanzado · IoT & AI</span>
+                    </div>
+
+                    <div class="resource-header">
+                        <div class="resource-icon">📡</div>
+                        <div class="resource-title-group">
+                            <h2>ESP32-S3 Bench Guide</h2>
+                            <div class="resource-subtitle">Guía de laboratorio y microcontrolador IoT</div>
+                        </div>
+                    </div>
+
+                    <p class="resource-description">
+                        Manual técnico exhaustivo y banco de experimentación interactivo para el microcontrolador ESP32-S3. Detalla la arquitectura Xtensa con instrucciones vectoriales de Inteligencia Artificial (TinyML), conectividad Wi-Fi/Bluetooth LE y diagramas interactivos de periféricos para proyectos industriales.
+                    </p>
+
+                    <ul class="feature-list">
+                        <li class="feature-item">
+                            <span class="bullet">🧠</span>
+                            <span><strong>Dual-Core Xtensa LX7</strong> con aceleración por hardware para TinyML</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="bullet">📶</span>
+                            <span><strong>Conectividad IoT</strong>: Wi-Fi 802.11 b/g/n y Bluetooth 5 (LE)</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="bullet">📌</span>
+                            <span><strong>Diagrama interactivo de pinout</strong>: GPIOs, ADC, SPI, I2C y UART</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="bullet">⚙️</span>
+                            <span><strong>Guías de configuración</strong> para Arduino IDE y ESP-IDF oficial</span>
+                        </li>
+                        <li class="feature-item">
+                            <span class="bullet">🚀</span>
+                            <span><strong>Prácticas de instrumentación</strong> para sensores y actuadores avanzados</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card-actions">
+                    <a href="https://esp-labs-web.vercel.app" target="_blank" rel="noopener noreferrer" class="cta-button btn-cyan" title="Abrir banco de pruebas en nueva pestaña">
+                        <span>Abrir ESP32-S3 Guide</span>
+                        <span>↗</span>
+                    </a>
+                    <button class="btn-copy" onclick="copyToClipboard('https://esp-labs-web.vercel.app', this)" title="Copiar enlace directo">
+                        <span>📋</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Learning Pathway Card -->
+        <div class="glass-card pathway-box reveal">
+            <h3>Ruta del Estudiante Maker</h3>
+            <p>Estrategia escalonada para guiar a los jóvenes desde sus primeros circuitos hasta la creación de proyectos de impacto tecnológico:</p>
+            
+            <div class="pathway-steps">
+                <div class="pathway-step">
+                    <div class="step-num">Paso 01 · Fundamentos</div>
+                    <div class="step-title">Simulación en Arduino 3D</div>
+                    <div class="step-desc">Aprender lógica, programación y electrónica básica sin miedo a equivocarse ni costo en materiales, construyendo confianza técnica.</div>
+                </div>
+                <div class="pathway-step">
+                    <div class="step-num">Paso 02 · Conectividad</div>
+                    <div class="step-title">Hardware IoT con ESP32-S3</div>
+                    <div class="step-desc">Dominar microcontroladores industriales, enlaces a la nube, transmisión de datos telemétricos y modelos ligeros de IA en el borde.</div>
+                </div>
+                <div class="pathway-step">
+                    <div class="step-num">Paso 03 · Aplicación</div>
+                    <div class="step-title">Soluciones para la Comunidad</div>
+                    <div class="step-desc">Participar en hackatones CECyTE y desarrollar proyectos que resuelvan necesidades en salud, agricultura, energía o educación local.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Back Navigation -->
+        <div style="text-align: center; margin-top: 50px;" class="reveal">
+            <a href="index.html" class="back-link">
+                <span>←</span>
+                <span>Regresar a la Presentación General</span>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast-notice">
+        <span>✅</span>
+        <span id="toast-message">Enlace copiado al portapapeles</span>
+    </div>
+
+    <script src="./js/app.js"></script>
+    <script>
+        function copyToClipboard(url, btnElement) {
+            navigator.clipboard.writeText(url).then(() => {
+                showToast('Enlace copiado al portapapeles: ' + url);
+                const originalHtml = btnElement.innerHTML;
+                btnElement.innerHTML = '<span>✔️</span>';
+                setTimeout(() => {
+                    btnElement.innerHTML = originalHtml;
+                }, 2000);
+            }).catch(() => {
+                // Fallback prompt if clipboard API blocked
+                window.prompt('Copiar enlace:', url);
+            });
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const msgEl = document.getElementById('toast-message');
+            if (!toast) return;
+            msgEl.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+    </script>
+
+</body>
+
+</html>
+
